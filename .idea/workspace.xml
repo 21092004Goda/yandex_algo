@@ -1,0 +1,509 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="dcc07798-e133-48cd-b9fd-3ef62478efbf" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/.gitignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/.name" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/gradle.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/material_theme_project_new.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/build.gradle" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/gradle/wrapper/gradle-wrapper.jar" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/gradle/wrapper/gradle-wrapper.properties" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/gradlew" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/gradlew.bat" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/settings.gradle" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/org/kuro/algo_101_symmetric_tree/Solution.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/org/kuro/algo_101_symmetric_tree/TreeNode.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/org/kuro/algo_125_valid_palindrome/Solution.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/org/kuro/algo_1446_consecutive_characters/Solution.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/org/kuro/algo_167_two_sum_ll_input_array_is_sorted/Solution.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/org/kuro/algo_1_two_sum/Solution.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/org/kuro/algo_206_reverse_linked_list/ListNode.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/org/kuro/algo_206_reverse_linked_list/Solution.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/org/kuro/algo_20_valid_parentheses/Solution.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/org/kuro/algo_21_merge_two_sorted_lists/ListNode.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/org/kuro/algo_21_merge_two_sorted_lists/Solution.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/org/kuro/algo_228_summary_ranges/Solution.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/org/kuro/algo_232_implement_queue_using_stacks/MyQueue.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/org/kuro/algo_268_missing_number/Solution.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/org/kuro/algo_26_remove_duplicates_from_sorted_array/Solution.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/org/kuro/algo_283_move_zeroes/Solution.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/org/kuro/algo_350_intersection_of_two_arrays_ll/Solution.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/org/kuro/algo_392_is_subsequence/Solution.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/org/kuro/algo_415_add_strings/Solution.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/org/kuro/algo_557_reverse_words_in_a_string_lll/Solution.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/org/kuro/algo_771_jewels_and_stones/Solution.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/org/kuro/algo_88_merge_sorted_array/Solution.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/org/kuro/algo_933_number_of_recent_calls/RecentCounter.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/org/kuro/algo_938_range_sum_of_bst/Solution.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/org/kuro/algo_938_range_sum_of_bst/TreeNode.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/org/kuro/algo_977_squares_of_a_sorted_array/Solution.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/test/java/org.kuro.algo_167_two_sum_ll_input_array_is_sorted/TwoSumllInputArrayIsSorted167Test.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/test/java/org/kuro/algo_101_symmetric_tree/SymmetricTree101Test.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/test/java/org/kuro/algo_125_valid_palindrome/ValidPalindrome125Test.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/test/java/org/kuro/algo_1446_consecutive_characters/ConsecutiveCharacters1446Test.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/test/java/org/kuro/algo_1_two_sum/TwoSum1Test.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/test/java/org/kuro/algo_206_reverse_linked_list/ReverseLinkedList206Test.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/test/java/org/kuro/algo_20_valid_parentheses/ValidParentheses20Test.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/test/java/org/kuro/algo_21_merge_two_sorted_lists/MergeTwoSortedLists21Test.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/test/java/org/kuro/algo_228_summary_ranges/SummaryRanges228Test.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/test/java/org/kuro/algo_232_implement_queue_using_stacks/ImplementQueueUsingStacks232Test.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/test/java/org/kuro/algo_268_missing_number/MissingNumber268Test.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/test/java/org/kuro/algo_26_remove_duplicates_from_sorted_array/RemoveDuplicatesFromSortedArray26Test.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/test/java/org/kuro/algo_283_move_zeroes/MoveZeroes283Test.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/test/java/org/kuro/algo_350_intersection_of_two_arrays_ll/IntersectionOfTwoArraysll350Test.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/test/java/org/kuro/algo_392_is_subsequence/IsSubsequence392Test.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/test/java/org/kuro/algo_415_add_strings/AddStrings415Test.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/test/java/org/kuro/algo_557_reverse_words_in_a_string_lll/ReverseWordsInAStringlll557Test.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/test/java/org/kuro/algo_771_jewels_and_stones/JewelsAndStones771Test.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/test/java/org/kuro/algo_88_merge_sorted_array/MergeSortedArray88Test.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/test/java/org/kuro/algo_933_number_of_recent_calls/NumberOfRecentCalls933Test.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/test/java/org/kuro/algo_938_range_sum_of_bst/RangeSumOfBst938Test.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/test/java/org/kuro/algo_977_squares_of_a_sorted_array/SquaresOfASortedArray977Test.java" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="ExternalProjectsData">
+    <projectState path="$PROJECT_DIR$">
+      <ProjectState />
+    </projectState>
+  </component>
+  <component name="ExternalProjectsManager">
+    <system id="GRADLE">
+      <state>
+        <task path="$PROJECT_DIR$">
+          <activation />
+        </task>
+        <projects_view>
+          <tree_state>
+            <expand>
+              <path>
+                <item name="" type="6a2764b6:ExternalProjectsStructure$RootNode" />
+                <item name="algo_228_summary_ranges" type="f1a62948:ProjectNode" />
+              </path>
+            </expand>
+            <select />
+          </tree_state>
+        </projects_view>
+      </state>
+    </system>
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Class" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="ProjectCodeStyleSettingsMigration">
+    <option name="version" value="2" />
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 8
+}</component>
+  <component name="ProjectId" id="2zrlXlaI8RXEvH5980dWkmHe57D" />
+  <component name="ProjectViewState">
+    <option name="flattenPackages" value="true" />
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+    <option name="showMembers" value="true" />
+    <option name="showVisibilityIcons" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "Downloaded.Files.Path.Enabled": "false",
+    "Gradle.AddStrings415Test.testAssertTrue001.executor": "Run",
+    "Gradle.Build algo_yandex.executor": "Run",
+    "Gradle.ConsecutiveCharacters1446Test.testAssertTrue001.executor": "Run",
+    "Gradle.ConsecutiveCharacters1446Test.testAssertTrue002.executor": "Run",
+    "Gradle.ConsecutiveCharacters1446Test.testAssertTrue003.executor": "Run",
+    "Gradle.ImplementQueueUsingStacks232Test.testAssertTrue.executor": "Run",
+    "Gradle.IntersectionOfTwoArraysll350Test.testAssertTrue001.executor": "Run",
+    "Gradle.JewelsAndStones771Test.testAssertTrue001.executor": "Run",
+    "Gradle.JewelsAndStones771Test.testAssertTrue002.executor": "Run",
+    "Gradle.MergeSortedArray88Test.testAssertTrue001.executor": "Run",
+    "Gradle.MergeSortedArray88Test.testAssertTrue002.executor": "Run",
+    "Gradle.MergeSortedArray88Test.testAssertTrue003.executor": "Run",
+    "Gradle.MergeTwoSortedLists21Test.testAssertTrue.executor": "Run",
+    "Gradle.MergeTwoSortedLists21Test.testAssertTrue001.executor": "Run",
+    "Gradle.MergeTwoSortedLists21Test.testAssertTrue002.executor": "Run",
+    "Gradle.MissingNumber268Test.testAssertTrue.executor": "Run",
+    "Gradle.MissingNumber268Test.testAssertTrue002.executor": "Run",
+    "Gradle.MissingNumber268Test.testAssertTrue003.executor": "Run",
+    "Gradle.MoveZeroes283Test.testAssertTrue001.executor": "Run",
+    "Gradle.NumberOfRecentCalls933Test.testAcceptTrue001.executor": "Run",
+    "Gradle.RangeSumOfBst938Test.testAssertTrue001.executor": "Debug",
+    "Gradle.RemoveDuplicatesFromSortedArray26Test.executor": "Run",
+    "Gradle.RemoveDuplicatesFromSortedArray26Test.testAssertTrue001.executor": "Run",
+    "Gradle.RemoveDuplicatesFromSortedArray26Test.testAssertTrue002.executor": "Run",
+    "Gradle.RemoveDuplicatesFromSortedArray26Test.testAssertTrue003.executor": "Run",
+    "Gradle.RemoveDuplicatesFromSortedArray26Test.testAssertTrue004.executor": "Run",
+    "Gradle.RemoveDuplicatesFromSortedArray26Test.testAssertTrue005.executor": "Run",
+    "Gradle.ReverseLinkedList206Test.testReverseList.executor": "Run",
+    "Gradle.ReverseWordsInAStringlll557Test.executor": "Run",
+    "Gradle.ReverseWordsInAStringlll557Test.testAssertTrue001.executor": "Debug",
+    "Gradle.ReverseWordsInAStringlll557Test.testAssertTrue002.executor": "Run",
+    "Gradle.SquaresOfASortedArray977Test.executor": "Run",
+    "Gradle.SquaresOfASortedArray977Test.testAssertTrue001.executor": "Run",
+    "Gradle.SquaresOfASortedArray977Test.testAssertTrue002.executor": "Run",
+    "Gradle.SquaresOfASortedArray977Test.testAssertTrue003.executor": "Run",
+    "Gradle.SquaresOfASortedArray977Test.testAssertTrue004.executor": "Debug",
+    "Gradle.SummaryRanges228Test.testEmptyList.executor": "Run",
+    "Gradle.SymmetricTree101Test.executor": "Run",
+    "Gradle.SymmetricTree101Test.testAssertFalse001.executor": "Run",
+    "Gradle.SymmetricTree101Test.testAssertFalse002.executor": "Run",
+    "Gradle.SymmetricTree101Test.testAssertTrue001.executor": "Run",
+    "Gradle.SymmetricTree101Test.testAssertTrue002.executor": "Run",
+    "Gradle.TwoSum1Test.executor": "Run",
+    "Gradle.TwoSum1Test.testAssertTrue001.executor": "Run",
+    "Gradle.TwoSumllInputArrayIsSorted167Test.executor": "Run",
+    "Gradle.TwoSumllInputArrayIsSorted167Test.testAssertTrue001.executor": "Run",
+    "Gradle.ValidPalindrome125Test.executor": "Debug",
+    "Gradle.ValidPalindrome125Test.testAssertFalse002Palindrome.executor": "Run",
+    "Gradle.ValidPalindrome125Test.testAssertFalse003Palindrome.executor": "Run",
+    "Gradle.ValidPalindrome125Test.testAssertFalsePalindrome.executor": "Debug",
+    "Gradle.ValidPalindrome125Test.testAssertTrue001Palindrome.executor": "Run",
+    "Gradle.ValidPalindrome125Test.testAssertTruePalindrome.executor": "Debug",
+    "Gradle.ValidParentheses20Test.executor": "Run",
+    "Gradle.ValidParentheses20Test.testAssertFalse001.executor": "Run",
+    "Gradle.ValidParentheses20Test.testAssertTrue001.executor": "Run",
+    "Gradle.algo_yandex [:org.kuro.summary_ranges_228.Main.main()].executor": "Run",
+    "Repository.Attach.Annotations": "false",
+    "Repository.Attach.JavaDocs": "false",
+    "Repository.Attach.Sources": "false",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "SHARE_PROJECT_CONFIGURATION_FILES": "true",
+    "deletionFromPopupRequiresConfirmation": "false",
+    "git-widget-placeholder": "master",
+    "kotlin-language-version-configured": "true",
+    "last_directory_selection": "C:/Users/samb2/IdeaProjects/algo/algo_yandex/src/main/java/org/kuro/summary_ranges_228",
+    "last_opened_file_path": "C:/Users/samb2/IdeaProjects/algo/algo_yandex",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "project.structure.last.edited": "Project",
+    "project.structure.proportion": "0.0",
+    "project.structure.side.proportion": "0.0",
+    "settings.editor.selected.configurable": "preferences.keymap",
+    "vue.rearranger.settings.migration": "true"
+  }
+}]]></component>
+  <component name="RecentsManager">
+    <key name="MoveFile.RECENT_KEYS">
+      <recent name="C:\Users\samb2\IdeaProjects\algo\algo_yandex\src\test\java" />
+    </key>
+    <key name="MoveClassesOrPackagesDialog.RECENTS_KEY">
+      <recent name="" />
+    </key>
+  </component>
+  <component name="RunManager" selected="Gradle.AddStrings415Test.testAssertTrue001">
+    <configuration name="AddStrings415Test.testAssertTrue001" type="GradleRunConfiguration" factoryName="Gradle" temporary="true">
+      <ExternalSystemSettings>
+        <option name="executionName" />
+        <option name="externalProjectPath" value="$PROJECT_DIR$" />
+        <option name="externalSystemIdString" value="GRADLE" />
+        <option name="scriptParameters" value="" />
+        <option name="taskDescriptions">
+          <list />
+        </option>
+        <option name="taskNames">
+          <list>
+            <option value=":test" />
+            <option value="--tests" />
+            <option value="&quot;org.kuro.algo_415_add_strings.AddStrings415Test.testAssertTrue001&quot;" />
+          </list>
+        </option>
+        <option name="vmOptions" />
+      </ExternalSystemSettings>
+      <ExternalSystemDebugServerProcess>false</ExternalSystemDebugServerProcess>
+      <ExternalSystemReattachDebugProcess>true</ExternalSystemReattachDebugProcess>
+      <DebugAllEnabled>false</DebugAllEnabled>
+      <RunAsTest>true</RunAsTest>
+      <method v="2" />
+    </configuration>
+    <configuration name="RangeSumOfBst938Test.testAssertTrue001" type="GradleRunConfiguration" factoryName="Gradle" temporary="true">
+      <ExternalSystemSettings>
+        <option name="executionName" />
+        <option name="externalProjectPath" value="$PROJECT_DIR$" />
+        <option name="externalSystemIdString" value="GRADLE" />
+        <option name="scriptParameters" value="" />
+        <option name="taskDescriptions">
+          <list />
+        </option>
+        <option name="taskNames">
+          <list>
+            <option value=":test" />
+            <option value="--tests" />
+            <option value="&quot;org.kuro.algo_938_range_sum_of_bst.RangeSumOfBst938Test.testAssertTrue001&quot;" />
+          </list>
+        </option>
+        <option name="vmOptions" />
+      </ExternalSystemSettings>
+      <ExternalSystemDebugServerProcess>false</ExternalSystemDebugServerProcess>
+      <ExternalSystemReattachDebugProcess>true</ExternalSystemReattachDebugProcess>
+      <DebugAllEnabled>false</DebugAllEnabled>
+      <RunAsTest>true</RunAsTest>
+      <method v="2" />
+    </configuration>
+    <configuration name="ReverseWordsInAStringlll557Test" type="GradleRunConfiguration" factoryName="Gradle" temporary="true">
+      <ExternalSystemSettings>
+        <option name="executionName" />
+        <option name="externalProjectPath" value="$PROJECT_DIR$" />
+        <option name="externalSystemIdString" value="GRADLE" />
+        <option name="scriptParameters" value="" />
+        <option name="taskDescriptions">
+          <list />
+        </option>
+        <option name="taskNames">
+          <list>
+            <option value=":test" />
+            <option value="--tests" />
+            <option value="&quot;org.kuro.algo_557_reverse_words_in_a_string_lll.ReverseWordsInAStringlll557Test&quot;" />
+          </list>
+        </option>
+        <option name="vmOptions" />
+      </ExternalSystemSettings>
+      <ExternalSystemDebugServerProcess>false</ExternalSystemDebugServerProcess>
+      <ExternalSystemReattachDebugProcess>true</ExternalSystemReattachDebugProcess>
+      <DebugAllEnabled>false</DebugAllEnabled>
+      <RunAsTest>true</RunAsTest>
+      <method v="2" />
+    </configuration>
+    <configuration name="ReverseWordsInAStringlll557Test.testAssertTrue001" type="GradleRunConfiguration" factoryName="Gradle" temporary="true">
+      <ExternalSystemSettings>
+        <option name="executionName" />
+        <option name="externalProjectPath" value="$PROJECT_DIR$" />
+        <option name="externalSystemIdString" value="GRADLE" />
+        <option name="scriptParameters" value="" />
+        <option name="taskDescriptions">
+          <list />
+        </option>
+        <option name="taskNames">
+          <list>
+            <option value=":test" />
+            <option value="--tests" />
+            <option value="&quot;org.kuro.algo_557_reverse_words_in_a_string_lll.ReverseWordsInAStringlll557Test.testAssertTrue001&quot;" />
+          </list>
+        </option>
+        <option name="vmOptions" />
+      </ExternalSystemSettings>
+      <ExternalSystemDebugServerProcess>false</ExternalSystemDebugServerProcess>
+      <ExternalSystemReattachDebugProcess>true</ExternalSystemReattachDebugProcess>
+      <DebugAllEnabled>false</DebugAllEnabled>
+      <RunAsTest>true</RunAsTest>
+      <method v="2" />
+    </configuration>
+    <configuration name="ReverseWordsInAStringlll557Test.testAssertTrue002" type="GradleRunConfiguration" factoryName="Gradle" temporary="true">
+      <ExternalSystemSettings>
+        <option name="executionName" />
+        <option name="externalProjectPath" value="$PROJECT_DIR$" />
+        <option name="externalSystemIdString" value="GRADLE" />
+        <option name="scriptParameters" value="" />
+        <option name="taskDescriptions">
+          <list />
+        </option>
+        <option name="taskNames">
+          <list>
+            <option value=":test" />
+            <option value="--tests" />
+            <option value="&quot;org.kuro.algo_557_reverse_words_in_a_string_lll.ReverseWordsInAStringlll557Test.testAssertTrue002&quot;" />
+          </list>
+        </option>
+        <option name="vmOptions" />
+      </ExternalSystemSettings>
+      <ExternalSystemDebugServerProcess>false</ExternalSystemDebugServerProcess>
+      <ExternalSystemReattachDebugProcess>true</ExternalSystemReattachDebugProcess>
+      <DebugAllEnabled>false</DebugAllEnabled>
+      <RunAsTest>true</RunAsTest>
+      <method v="2" />
+    </configuration>
+    <recent_temporary>
+      <list>
+        <item itemvalue="Gradle.AddStrings415Test.testAssertTrue001" />
+        <item itemvalue="Gradle.ReverseWordsInAStringlll557Test" />
+        <item itemvalue="Gradle.ReverseWordsInAStringlll557Test.testAssertTrue002" />
+        <item itemvalue="Gradle.ReverseWordsInAStringlll557Test.testAssertTrue001" />
+        <item itemvalue="Gradle.RangeSumOfBst938Test.testAssertTrue001" />
+      </list>
+    </recent_temporary>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-jdk-9823dce3aa75-28b599e66164-intellij.indexing.shared.core-IU-242.23726.103" />
+        <option value="bundled-js-predefined-d6986cc7102b-5c90d61e3bab-JavaScript-IU-242.23726.103" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="SpellCheckerSettings" RuntimeDictionaries="0" Folders="0" CustomDictionaries="0" DefaultDictionary="application-level" UseSingleDictionary="true" transferred="true" />
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="dcc07798-e133-48cd-b9fd-3ef62478efbf" name="Changes" comment="" />
+      <created>1752497114511</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1752497114511</updated>
+      <workItem from="1752497115651" duration="686000" />
+      <workItem from="1752497842849" duration="665000" />
+      <workItem from="1752498526573" duration="13869000" />
+      <workItem from="1753376923009" duration="6398000" />
+      <workItem from="1754424053439" duration="18927000" />
+      <workItem from="1754925825924" duration="8317000" />
+      <workItem from="1755192732777" duration="2275000" />
+      <workItem from="1755250360864" duration="12686000" />
+      <workItem from="1755364237300" duration="96000" />
+      <workItem from="1755364449629" duration="35000" />
+      <workItem from="1755417249134" duration="12361000" />
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+  <component name="XDebuggerManager">
+    <breakpoint-manager>
+      <breakpoints>
+        <line-breakpoint enabled="true" type="java-line">
+          <url>file://$PROJECT_DIR$/src/main/java/org/kuro/algo_125_valid_palindrome/Solution.java</url>
+          <line>25</line>
+          <option name="timeStamp" value="7" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="java-line">
+          <url>file://$PROJECT_DIR$/src/test/java/org/kuro/algo_125_valid_palindrome/ValidPalindrome125Test.java</url>
+          <line>11</line>
+          <option name="timeStamp" value="11" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="java-line">
+          <url>file://$PROJECT_DIR$/src/main/java/org/kuro/algo_125_valid_palindrome/Solution.java</url>
+          <line>5</line>
+          <option name="timeStamp" value="12" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="java-line">
+          <url>file://$PROJECT_DIR$/src/main/java/org/kuro/algo_125_valid_palindrome/Solution.java</url>
+          <line>7</line>
+          <option name="timeStamp" value="13" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="java-line">
+          <url>file://$PROJECT_DIR$/src/main/java/org/kuro/algo_125_valid_palindrome/Solution.java</url>
+          <line>11</line>
+          <option name="timeStamp" value="14" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="java-line">
+          <url>file://$PROJECT_DIR$/src/main/java/org/kuro/algo_125_valid_palindrome/Solution.java</url>
+          <line>15</line>
+          <option name="timeStamp" value="15" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="java-line">
+          <url>file://$PROJECT_DIR$/src/main/java/org/kuro/algo_125_valid_palindrome/Solution.java</url>
+          <line>20</line>
+          <option name="timeStamp" value="16" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="java-line">
+          <url>file://$PROJECT_DIR$/src/main/java/org/kuro/algo_125_valid_palindrome/Solution.java</url>
+          <line>23</line>
+          <option name="timeStamp" value="17" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="java-line">
+          <url>file://$PROJECT_DIR$/src/main/java/org/kuro/algo_20_valid_parentheses/Solution.java</url>
+          <line>9</line>
+          <option name="timeStamp" value="24" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="java-line">
+          <url>file://$PROJECT_DIR$/src/main/java/org/kuro/algo_101_symmetric_tree/Solution.java</url>
+          <line>8</line>
+          <option name="timeStamp" value="33" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="java-line">
+          <url>file://$PROJECT_DIR$/src/test/java/org/kuro/algo_101_symmetric_tree/SymmetricTree101Test.java</url>
+          <line>37</line>
+          <option name="timeStamp" value="34" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="java-line">
+          <url>file://$PROJECT_DIR$/src/main/java/org/kuro/algo_101_symmetric_tree/Solution.java</url>
+          <line>9</line>
+          <option name="timeStamp" value="37" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="java-line">
+          <url>file://$PROJECT_DIR$/src/main/java/org/kuro/algo_1446_consecutive_characters/Solution.java</url>
+          <line>6</line>
+          <option name="timeStamp" value="41" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="java-line">
+          <url>file://$PROJECT_DIR$/src/test/java/org/kuro/algo_232_implement_queue_using_stacks/ImplementQueueUsingStacks232Test.java</url>
+          <line>15</line>
+          <option name="timeStamp" value="42" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="java-line">
+          <url>file://$PROJECT_DIR$/src/test/java/org/kuro/algo_232_implement_queue_using_stacks/ImplementQueueUsingStacks232Test.java</url>
+          <line>11</line>
+          <option name="timeStamp" value="43" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="java-line">
+          <url>file://$PROJECT_DIR$/src/test/java/org/kuro/algo_232_implement_queue_using_stacks/ImplementQueueUsingStacks232Test.java</url>
+          <line>12</line>
+          <option name="timeStamp" value="44" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="java-line">
+          <url>file://$PROJECT_DIR$/src/main/java/org/kuro/algo_232_implement_queue_using_stacks/MyQueue.java</url>
+          <line>11</line>
+          <option name="timeStamp" value="47" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="java-line">
+          <url>file://$PROJECT_DIR$/src/main/java/org/kuro/algo_977_squares_of_a_sorted_array/Solution.java</url>
+          <line>6</line>
+          <option name="timeStamp" value="50" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="java-line">
+          <url>file://$PROJECT_DIR$/src/test/java/org.kuro.algo_167_two_sum_ll_input_array_is_sorted/TwoSumllInputArrayIsSorted167Test.java</url>
+          <line>12</line>
+          <option name="timeStamp" value="53" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="java-line">
+          <url>file://$PROJECT_DIR$/src/test/java/org/kuro/algo_26_remove_duplicates_from_sorted_array/RemoveDuplicatesFromSortedArray26Test.java</url>
+          <line>63</line>
+          <option name="timeStamp" value="58" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="java-line">
+          <url>file://$PROJECT_DIR$/src/test/java/org/kuro/algo_26_remove_duplicates_from_sorted_array/RemoveDuplicatesFromSortedArray26Test.java</url>
+          <line>23</line>
+          <option name="timeStamp" value="60" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="java-line">
+          <url>file://$PROJECT_DIR$/src/main/java/org/kuro/algo_938_range_sum_of_bst/Solution.java</url>
+          <line>6</line>
+          <option name="timeStamp" value="63" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="java-line">
+          <url>file://$PROJECT_DIR$/src/main/java/org/kuro/algo_557_reverse_words_in_a_string_lll/Solution.java</url>
+          <line>11</line>
+          <option name="timeStamp" value="66" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="java-field">
+          <url>file://$PROJECT_DIR$/src/main/java/org/kuro/algo_232_implement_queue_using_stacks/MyQueue.java</url>
+          <line>8</line>
+          <properties field="queue" class="org.kuro.algo_232_implement_queue_using_stacks.MyQueue" />
+          <option name="timeStamp" value="46" />
+        </line-breakpoint>
+      </breakpoints>
+    </breakpoint-manager>
+    <watches-manager>
+      <configuration name="GradleRunConfiguration">
+        <watch expression="nums1" />
+      </configuration>
+    </watches-manager>
+  </component>
+</project>
